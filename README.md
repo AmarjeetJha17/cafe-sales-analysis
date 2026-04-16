@@ -22,11 +22,11 @@
 
 ## 📁 Project Structure
 
-cafe-sales-analysis/
-├── cafe_sales_analysis.ipynb     # Complete notebbok
-├── dirty_cafe_sales.csv          # Original messy data
-├── cafe_sales_cleaned_final.csv  # Cleaned dataset
-└── README.md
+- cafe-sales-analysis/
+- ├── cafe_sales_analysis.ipynb     # Complete notebbok
+- ├── dirty_cafe_sales.csv          # Original messy data
+- ├── cafe_sales_cleaned_final.csv  # Cleaned dataset
+- └── README.md
 
 
 ## 🚀 How to Run
